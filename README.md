@@ -1,8 +1,8 @@
-# Olá, eu sou **[Seu Nome/Apelido]**! 👋
+# Olá, eu sou **[Anthony de Paula]**! 👋
 
 ### 🚀 Desenvolvedor(a) [Sua Área Principal: Ex: Full Stack, Mobile, Data Science]
 
-Sou um(a) desenvolvedor(a) apaixonado(a) por **[Tecnologia Favorita/Foco Principal]** e adoro transformar ideias em realidade através do código.
+Sou um desenvolvedor iniciante, mas busco aprender ao maximo  **[Java Script/Desenvolver Sites e Soluções]** Gosto muito de Aprender por meio da Tecnologia me faz perceber coisas que normalmente não seriam possiveis para alguem comum.
 
 ---
 
@@ -10,14 +10,14 @@ Sou um(a) desenvolvedor(a) apaixonado(a) por **[Tecnologia Favorita/Foco Princip
 
 Aqui estão algumas das tecnologias e ferramentas com as quais eu trabalho:
 
-| Categoria | Tecnologias/Ferramentas |
+| Estudante/Assitente| Tecnologias/Ferramentas |
 | :--- | :--- |
-| **Linguagens** | Python, JavaScript (ES6+), TypeScript, HTML5, CSS3, [Outra] |
+| **Linguagens** | Python, JavaScript (ES6+), TypeScript, HTML, CSS, Flutter. |
 | **Frontend** | React, Vue.js, Svelte, Tailwind CSS, Bootstrap |
 | **Backend** | Node.js, Express, Django, Spring Boot |
-| **Banco de Dados** | PostgreSQL, MongoDB, MySQL, Redis |
-| **DevOps/Cloud** | Docker, Kubernetes, AWS, Google Cloud, CI/CD |
-| **Outras** | Git, GitHub Actions, Figma, Jest, Cypress |
+| **Banco de Dados** | MongoDB, MySQL |
+| **DevOps/Cloud** | Google Cloud, CI/CD |
+| **Outras** | Git, GitHub Actions, Figma |
 
 ---
 
@@ -29,15 +29,15 @@ Você pode adicionar estatísticas dinâmicas do seu GitHub. **Lembre-se de subs
 
 ### 📈 Estatísticas Gerais
 
-[![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=SEU-USERNAME&show_icons=true&theme=nord&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
+[![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=AnthonyDevluk2210&show_icons=true&theme=nord&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
 
 ### 🔥 Streak (Sequência de Contribuições)
 
-[![GitHub Streak](https://github-readme-streak-stats.vercel.app/?user=SEU-USERNAME&theme=nord&hide_border=true)](https://github.com/denvercoder1/github-readme-streak-stats)
+[![GitHub Streak](https://github-readme-streak-stats.vercel.app/?user=AnthonyDevluk2210&theme=nord&hide_border=true)](https://github.com/denvercoder1/github-readme-streak-stats)
 
 ---
 
 ## 🎯 Projetos em Destaque
 
-* **[Nome do Projeto 1]** - Uma breve descrição sobre o projeto e o que ele faz. **[Link para o Repo](https://github.com/SEU-USERNAME/REPO-PROJETO-1)**
-* **[Nome do Projeto 2]** - Focado em [Tecnologia Principal] e resolve o problema X. **[Link para o Repo](
+* **[Trabalhos com FrontEnd]** - Trabalhos que usei para descobrir as funcionalidades e meios de uso do FrontEnd **[Link para o Repo](https://github.com/AnthonyDevluk2210/CursoFrontEnd)**
+* **[Trabalhos com Mobile]** - Focado em fazer apps para plataforma mobile usando linguagens retrospectivas para cada app. **[Link para o Repo](
