@@ -18,10 +18,9 @@ Aqui estão algumas das tecnologias e ferramentas com as quais eu trabalho:
 | Estudante/Assitente| Tecnologias/Ferramentas |
 | :--- | :--- |
 | **Linguagens** | Python, JavaScript (ES6+), TypeScript, HTML, CSS, Flutter. |
-| **Frontend** | React, Vue.js, Svelte, Tailwind CSS, Bootstrap |
-| **Backend** | Node.js, Express, Django, Spring Boot |
+ | **Frontend** | React, Vue.js, CSS, Bootstrap |
+| **Backend** | Node.js, Express, Django, |
 | **Banco de Dados** | MongoDB, MySQL |
-| **DevOps/Cloud** | Google Cloud, CI/CD |
 | **Outras** | Git, GitHub Actions, Figma |
 
 ---
