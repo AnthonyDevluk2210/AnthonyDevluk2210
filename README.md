@@ -1,6 +1,6 @@
 # Olá, eu sou **[Anthony de Paula]**! 👋
 
-### 🚀 Desenvolvedor(a) [Sua Área Principal: Ex: Full Stack, Mobile, Data Science]
+### 🚀 Desenvolvedor [Área Principal: FrontEnd e BackEnd]
 
 Sou um desenvolvedor iniciante, mas busco aprender ao maximo  **[Java Script/Desenvolver Sites e Soluções]** Gosto muito de Aprender por meio da Tecnologia me faz perceber coisas que normalmente não seriam possiveis para alguem comum.
 
