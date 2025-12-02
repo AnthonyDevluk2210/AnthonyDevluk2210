@@ -5,6 +5,11 @@
 Sou um desenvolvedor iniciante, mas busco aprender ao maximo  **[Java Script/Desenvolver Sites e Soluções]** Gosto muito de Aprender por meio da Tecnologia me faz perceber coisas que normalmente não seriam possiveis para alguem comum.
 
 ---
+<div>
+  <a href="https://beacons.ai/AnthonyDevluk2210">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=AnthonyDevluk2210&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
+     <img height="180em" src="https://github-readme-stats.vercel.app/api?username=AnthonyDevluk2210&layout=compact&langs_count=16&theme=dracula"/>
+  </div>
 
 ## 🛠️ Minhas Habilidades Técnicas
 
@@ -18,22 +23,6 @@ Aqui estão algumas das tecnologias e ferramentas com as quais eu trabalho:
 | **Banco de Dados** | MongoDB, MySQL |
 | **DevOps/Cloud** | Google Cloud, CI/CD |
 | **Outras** | Git, GitHub Actions, Figma |
-
----
-
-## 🌟 Estatísticas do GitHub (Destaque!)
-
-Você pode adicionar estatísticas dinâmicas do seu GitHub. **Lembre-se de substituir `SEU-USERNAME` pelo seu nome de usuário real!**
-
-> **Dica:** Para usar essas imagens, você precisa usar serviços como [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats) e [GitHub Streak](https://github.com/denvercoder1/github-readme-streak-stats).
-
-### 📈 Estatísticas Gerais
-
-[![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=AnthonyDevluk2210&show_icons=true&theme=nord&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
-
-### 🔥 Streak (Sequência de Contribuições)
-
-[![GitHub Streak](https://github-readme-streak-stats.vercel.app/?user=AnthonyDevluk2210&theme=nord&hide_border=true)](https://github.com/denvercoder1/github-readme-streak-stats)
 
 ---
 
