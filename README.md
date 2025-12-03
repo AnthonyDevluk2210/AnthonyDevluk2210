@@ -27,5 +27,5 @@ Aqui estão algumas das tecnologias e ferramentas com as quais eu trabalho:
 
 ## 🎯 Projetos em Destaque
 
-* **[Trabalhos com FrontEnd]** - Trabalhos que usei para descobrir as funcionalidades e meios de uso do FrontEnd **[Link para o Repo](https://github.com/AnthonyDevluk2210/CursoFrontEnd)**
-* **[Trabalhos com Mobile]** - Focado em fazer apps para plataforma mobile usando linguagens retrospectivas para cada app. **[Link para o Repo](
+* **[Trabalhos com FrontEnd]** - Trabalhos que usei para descobrir as funcionalidades e meios de uso do FrontEnd **[Link para o Repositório](https://github.com/AnthonyDevluk2210/CursoFrontEnd)**
+* **[Trabalhos com Mobile]** - Focado em fazer apps para plataforma mobile usando linguagens retrospectivas para cada app. **[Link para o Repositório](https://github.com/AnthonyDevluk2210/Mobile)**
